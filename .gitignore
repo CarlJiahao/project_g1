@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+*.egg
+
+# 虚拟环境 / Conda
+venv_g1/
+venv/
+env/
+.env/
+.venv/
+*.conda/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude Code
+.claude/
+settings.json
+settings.local.json
+
+# 系统
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 日志
+logs/
+*.log
+MUJOCO_LOG.TXT
+
+# 模型文件
+*.pt
+*.onnx
+*.pth
+*.ckpt
+
+# 训练产物
+runs/
+
+# 外部仓库
+repos/
+isaacgym/
+OpenHomie/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
