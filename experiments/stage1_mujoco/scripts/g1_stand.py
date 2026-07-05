@@ -6,7 +6,7 @@ from pathlib import Path
 import os
 
 g1_dir = Path(
-    "/home/admin1/project_g1/repos/unitree_rl_gym/"
+    "/mnt/e/wsl_all_projects/g1_robot/project_g1/repos/unitree_rl_gym/"
     "resources/robots/g1_description"
 )
 os.chdir(str(g1_dir))

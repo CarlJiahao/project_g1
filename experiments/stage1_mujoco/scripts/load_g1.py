@@ -5,7 +5,7 @@ import time
 from pathlib import Path
 
 # 模型路径
-model_dir = Path("/home/admin1/project_g1/repos/unitree_rl_gym/resources/robots/g1_description")
+model_dir = Path("/mnt/e/wsl_all_projects/g1_robot/project_g1/repos/unitree_rl_gym/resources/robots/g1_description")
 xml_path = model_dir / "g1_29dof.xml"
 
 print(f"加载模型: {xml_path}")

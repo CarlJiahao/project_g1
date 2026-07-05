@@ -16,7 +16,7 @@ import torch
 import mujoco
 import mujoco.viewer
 
-REPO_ROOT = os.path.expanduser("~/project_github/robot-unitree-g1")
+REPO_ROOT = "/mnt/e/wsl_all_projects/github_repos/project_github/robot-unitree-g1"
 SCENE_PATH = os.path.join(REPO_ROOT, "resources", "g1", "scene_minimal.xml")
 
 

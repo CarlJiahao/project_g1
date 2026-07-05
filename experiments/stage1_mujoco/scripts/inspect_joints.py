@@ -3,7 +3,7 @@ import mujoco
 from pathlib import Path
 
 xml = Path(
-    "/home/admin1/project_g1/repos/unitree_rl_gym/"
+    "/mnt/e/wsl_all_projects/g1_robot/project_g1/repos/unitree_rl_gym/"
     "resources/robots/g1_description/g1_29dof.xml"
 )
 model = mujoco.MjModel.from_xml_path(str(xml))
